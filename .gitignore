@@ -1,0 +1,8 @@
+# This repository holds generated Homebrew formulae and nothing else.
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

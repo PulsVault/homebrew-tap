@@ -1,0 +1,4 @@
+# Keeps the Formula/ directory present in git before the first release.
+#
+# The release pipeline writes Formula/pulsvault.rb here automatically
+# (tools/ci/update-homebrew-tap.sh). Do not add formulae by hand.
